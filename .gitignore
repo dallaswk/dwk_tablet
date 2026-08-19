@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------
+# dwk_tablet - ficheros que NO deben subirse al repositorio
+# ---------------------------------------------------------------
+
+# Estado generado en runtime por el propio recurso
+# (data/admins.json guarda identificadores 'license:' de tus admins)
+data/admins.json
+data/*.json
+
+# Configuracion del servidor: va en tu server.cfg, nunca dentro del recurso
+*.cfg
+.env
+*.env
+secrets.*
+*.key
+*.pem
+*.crt
+*.pfx
+
+# Herramientas y editores locales
+.claude/
+.cursor/
+.vscode/
+.idea/
+*.code-workspace
+
+# Sistema operativo
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Temporales, logs y copias de seguridad
+*.log
+*.tmp
+*.bak
+*.old
+*.orig
+*.rej
+*~
+*.swp
+
+# Dependencias y artefactos de build (por si algun dia se anade tooling)
+node_modules/
+__pycache__/
+*.zip
+*.rar
+*.7z
